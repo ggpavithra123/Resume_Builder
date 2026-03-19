@@ -14,7 +14,7 @@ await connectDB()
 
 // CORS configuration
 const corsOptions = {
-  origin: "http://localhost:5173", // allow only this URL
+  origin: "https://resume-builder-opal-tau.vercel.app", // allow only this URL
   methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true // if you want to allow cookies
 };
